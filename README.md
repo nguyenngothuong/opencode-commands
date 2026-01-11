@@ -8,45 +8,51 @@ Commands are reusable prompts that you can run in OpenCode TUI by typing `/comma
 
 ## Installation
 
-Copy any command files to your OpenCode command directory:
+Copy command files to your OpenCode command directory:
 
-- **Per-project**: `.opencode/command/`
-- **Global**: `~/.config/opencode/command/`
+```bash
+# Per-project (recommended)
+cp git/*.md .opencode/command/
+cp code-quality/*.md .opencode/command/
+
+# Or global
+cp git/*.md ~/.config/opencode/command/
+```
 
 ## Available Commands
 
-### Git & Version Control
+### 📁 `git/` - Git & Version Control
 
 | Command | Description |
 |---------|-------------|
-| `/commit` | Smart git commit with conventional prefixes |
-| `/breaking` | Breaking change release with CHANGELOG update |
-| `/pr-review` | Review PR changes and suggest improvements |
+| [`commit.md`](git/commit.md) | Smart git commit with conventional prefixes |
+| [`breaking.md`](git/breaking.md) | Breaking change release with CHANGELOG update |
+| [`pr-review.md`](git/pr-review.md) | Review PR changes and suggest improvements |
+| [`issues.md`](git/issues.md) | Search GitHub issues |
 
-### Code Quality
-
-| Command | Description |
-|---------|-------------|
-| `/rmslop` | Remove AI-generated code slop |
-| `/spellcheck` | Check spelling/grammar in markdown files |
-| `/fix-types` | Fix TypeScript type errors |
-| `/refactor` | Refactor code for maintainability |
-| `/optimize` | Performance optimization analysis |
-
-### Documentation
+### 📁 `code-quality/` - Code Quality
 
 | Command | Description |
 |---------|-------------|
-| `/docs` | Add documentation to code |
-| `/explain` | Explain code or concept in detail |
+| [`rmslop.md`](code-quality/rmslop.md) | Remove AI-generated code slop |
+| [`spellcheck.md`](code-quality/spellcheck.md) | Check spelling/grammar in markdown files |
+| [`fix-types.md`](code-quality/fix-types.md) | Fix TypeScript type errors |
+| [`refactor.md`](code-quality/refactor.md) | Refactor code for maintainability |
+| [`optimize.md`](code-quality/optimize.md) | Performance optimization analysis |
 
-### Development
+### 📁 `docs/` - Documentation
 
 | Command | Description |
 |---------|-------------|
-| `/test-gen` | Generate unit tests for a file |
-| `/debug` | Quick debug session helper |
-| `/issues` | Search GitHub issues |
+| [`docs.md`](docs/docs.md) | Add documentation to code |
+| [`explain.md`](docs/explain.md) | Explain code or concept in detail |
+
+### 📁 `development/` - Development
+
+| Command | Description |
+|---------|-------------|
+| [`test-gen.md`](development/test-gen.md) | Generate unit tests for a file |
+| [`debug.md`](development/debug.md) | Quick debug session helper |
 
 ## Command Syntax
 
@@ -82,10 +88,11 @@ subtask: true  # Run as subagent
 
 PRs welcome! When adding a command:
 
-1. Use clear, descriptive filenames
-2. Include a helpful `description` in frontmatter
-3. Document what the command does in the prompt
-4. Test with OpenCode before submitting
+1. Put it in the appropriate category folder
+2. Use clear, descriptive filenames
+3. Include a helpful `description` in frontmatter
+4. Document what the command does in the prompt
+5. Test with OpenCode before submitting
 
 ## Learn More
 
