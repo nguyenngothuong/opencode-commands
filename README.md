@@ -94,11 +94,18 @@ PRs welcome! When adding a command:
 4. Document what the command does in the prompt
 5. Test with OpenCode before submitting
 
+## Community
+
+Join our Vietnamese AI Coding community to share commands, tips & tricks:
+
+[![Facebook Group](https://img.shields.io/badge/Facebook-Join%20Group-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/groups/729900670177437)
+
 ## Learn More
 
 - [OpenCode Commands Documentation](https://opencode.ai/docs/commands)
 - [OpenCode GitHub](https://github.com/anomalyco/opencode)
 - [OpenCode Discord](https://opencode.ai/discord)
+- [Facebook Community (Vietnamese)](https://www.facebook.com/groups/729900670177437)
 
 ## License
 
